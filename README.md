@@ -74,6 +74,12 @@ AES does not own:
   is `adopted` and defines required boundaries for safe-language/native ABIs,
   secret lifecycles, encrypted local state, platform hardening, and
   repository-data hygiene.
+- [AES-SEC-003 — Repository Secret Hygiene, CI Workflow Security, and Hostile-Input Verification](standards/AES-SEC-003-repository-secret-hygiene-workflow-security-and-hostile-input-verification.md)
+  is `draft` and evaluated in reporting mode only. It covers secrets, weak
+  credentials and sensitive files in commits; GitHub Actions workflow security;
+  and fail-closed handling of hostile input, tested against a pinned reference
+  corpus ([ADR-0003](adr/ADR-0003-AES-SEC-003-Repository-Security-Verification.md),
+  Proposed).
 
 `aes-manifest.yaml` is the machine-readable source for repository role,
 standard status, governing relationships, and compliance expectations.
