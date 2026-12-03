@@ -45,6 +45,9 @@ standards:
     - id: AES-SEC-002
       path: standards/AES-SEC-002-cross-language-secret-storage-boundaries.md
       status: adopted
+    - id: AES-SEC-003
+      path: standards/AES-SEC-003-repository-secret-hygiene-workflow-security-and-hostile-input-verification.md
+      status: draft
 compliance:
   required_profiles:
     - AES-DEV-001
