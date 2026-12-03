@@ -1,7 +1,7 @@
 ---
 id: CAN-120
 title: Engineering Report Standard
-status: draft
+status: adopted
 lifecycle: proposed
 type: standard
 owner: AES
@@ -53,7 +53,7 @@ Each report shall contain:
 - producing tool and version;
 - governing standards and policy set;
 - prior report identifier, when available;
-- report status: draft, issued, superseded, or withdrawn.
+- report status: issued, superseded, or withdrawn.
 
 Recommended identifier form:
 

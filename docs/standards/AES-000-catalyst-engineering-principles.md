@@ -2,7 +2,7 @@
 
 Document ID: AES-000
 Title: Catalyst Engineering Principles
-Status: Draft Complete
+Status: Adopted
 Category: Constitutional Standard
 Owner: AES
 Version: 0.1.0

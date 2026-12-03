@@ -2,7 +2,7 @@
 
 ## Status
 
-Draft 0.1
+Proposed 0.1
 
 ## Purpose
 

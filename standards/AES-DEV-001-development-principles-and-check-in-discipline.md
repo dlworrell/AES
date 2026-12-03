@@ -1,6 +1,6 @@
 # AES-DEV-001: Development Principles and Check-In Discipline
 
-Status: Draft
+Status: Adopted
 Owner: AES
 Scope: Catalyst ecosystem project repositories
 

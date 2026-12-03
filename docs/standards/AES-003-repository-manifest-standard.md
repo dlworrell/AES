@@ -1,6 +1,6 @@
 # AES-003 Repository Manifest Standard
 
-Status: Draft
+Status: Adopted
 Owner: AES
 Version: 0.3.0 (proposed)
 
