@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed
+Accepted (adopted through Catylist ADR-0018, 2026-12-03)
 
 Date: 2026-12-03
 Decision authority: Donovan Worrell
@@ -55,13 +55,15 @@ parts can run on every pull request without blocking.
   `adopted` (Catylist ADR-0018), and it is not a required profile.
 - AEMS can publish shared reporting detectors against it.
 - Each repository's first-run findings become evidence for the decision to
-  adopt the standard. The first run already reports an unpinned reusable
-  workflow reference (`@main`) in both AES and Catylist.
-- Adopting the standard, and any blocking enforcement, are separate future
-  decisions.
+  move that repository to enforcement. The first run already reports an
+  unpinned reusable workflow reference (`@main`) in both AES and Catylist.
+- The standard is adopted. Blocking enforcement is the only future decision,
+  made per repository with the owner's approval.
 
 ## Revision History
 
 - 2026-12-03: Proposed.
 - 2026-12-03: Catylist ADR-0018 retires the Draft status; AES-SEC-003 is
   adopted and stays in reporting mode until each repository's transition.
+- 2026-12-03: Accepted. Status and Consequences now match the adoption;
+  only blocking enforcement remains a future decision (AES issue #27).
