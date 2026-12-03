@@ -53,7 +53,7 @@ Each report shall contain:
 - producing tool and version;
 - governing standards and policy set;
 - prior report identifier, when available;
-- report status: issued, superseded, or withdrawn.
+- report status: draft, issued, superseded, or withdrawn.
 
 Recommended identifier form:
 
