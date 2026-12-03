@@ -31,14 +31,15 @@ input-handling defects, all of which were fixed.
 ## Decision
 
 1. Add AES-SEC-003, "Repository Secret Hygiene, CI Workflow Security, and
-   Hostile-Input Verification", as a Draft standard with three parts: commit
+   Hostile-Input Verification", as a standard with three parts: commit
    and repository hygiene, CI workflow security, and hostile-input
    verification.
 2. Name an established, pinned, digest-verified reference corpus, initially
    SecLists, rather than a Catalyst-specific list (Catylist ADR-0007 §2.4).
-3. Evaluate it in reporting mode only while it is a Draft. AEMS implements the
-   detectors (AEMS-ADR-003). Promotion to blocking follows the standard's AEMS
-   enforcement direction and needs the owner's approval for each repository.
+3. Evaluate it in reporting mode until a repository's transition to
+   enforcement is approved. AEMS implements the detectors (AEMS-ADR-003).
+   Promotion to blocking follows the standard's AEMS enforcement direction and
+   needs the owner's approval for each repository.
 
 ## Rationale
 
@@ -50,8 +51,8 @@ parts can run on every pull request without blocking.
 
 ## Consequences
 
-- AES gains one Draft security standard. `aes-manifest.yaml` lists it as
-  `draft`, and it is not a required profile.
+- AES gains one security standard. `aes-manifest.yaml` lists it as
+  `adopted` (Catylist ADR-0018), and it is not a required profile.
 - AEMS can publish shared reporting detectors against it.
 - Each repository's first-run findings become evidence for the decision to
   adopt the standard. The first run already reports an unpinned reusable
@@ -62,3 +63,5 @@ parts can run on every pull request without blocking.
 ## Revision History
 
 - 2026-12-03: Proposed.
+- 2026-12-03: Catylist ADR-0018 retires the Draft status; AES-SEC-003 is
+  adopted and stays in reporting mode until each repository's transition.

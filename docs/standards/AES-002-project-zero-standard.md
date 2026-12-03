@@ -1,6 +1,6 @@
 # AES-002 Project Zero Standard
 
-Status: Draft Complete
+Status: Adopted
 Owner: AES
 Version: 0.1.0
 
@@ -190,7 +190,7 @@ AEMS should automate assessment where practical. Engineering judgment remains wi
 
 ## Document Status
 
-Lifecycle: Draft Complete
+Lifecycle: Adopted
 Next State: Technical Review
 Owner: AES
 Consumers: AEMS, repo_templates, project repositories

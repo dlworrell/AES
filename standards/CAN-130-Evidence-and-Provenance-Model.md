@@ -1,7 +1,7 @@
 ---
 id: CAN-130
 title: Evidence and Provenance Model
-status: draft
+status: adopted
 lifecycle: proposed
 type: standard
 owner: AES

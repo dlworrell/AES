@@ -1,6 +1,6 @@
 # CAN-004 – Intellectual Lineage
 
-Status: Draft
+Status: Adopted
 
 ## Purpose
 

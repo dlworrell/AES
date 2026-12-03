@@ -1,6 +1,6 @@
 # AES-001 Repository Lifecycle Standard
 
-Status: Draft Complete
+Status: Adopted
 Owner: AES
 Version: 0.1.0
 
@@ -128,7 +128,7 @@ catylist tracks ecosystem-level lifecycle status.
 
 ## Document Status
 
-Lifecycle: Draft Complete
+Lifecycle: Adopted
 Next State: Technical Review
 Owner: AES
 Consumers: AEMS, repo_templates, project repositories

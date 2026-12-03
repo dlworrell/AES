@@ -1,7 +1,7 @@
 # AES-SEC-003: Repository Secret Hygiene, CI Workflow Security, and Hostile-Input Verification
 
-Status: Draft
-Version: 0.1
+Status: Adopted
+Version: 0.2
 Owner: AES
 Authority: Catylist Code of Conduct Laws 2, 5 and 6; Catylist ADR-0004, ADR-0007 and ADR-0009
 Implemented by: AEMS (`docs/engineering/AES-SEC-003-reporting-plan.md`)
@@ -33,7 +33,8 @@ not replace either standard.
 - MAY: permitted option.
 - BANNED: prohibited outside an explicitly reviewed exception.
 
-While this standard is Draft, every rule is evaluated in reporting mode only.
+Until a repository's transition to enforcement is approved, every rule is
+evaluated there in reporting mode only.
 
 ## Applicability
 
@@ -158,15 +159,14 @@ An adopting repository MUST record:
 
 ## AEMS Enforcement Direction
 
-AEMS SHOULD ratchet this draft in reporting mode before blocking:
+AEMS SHOULD ratchet this standard in reporting mode before blocking:
 
 1. publish the pinned corpus, the commit scan and the workflow lint as a
    reusable, commit-pinned workflow;
 2. inventory each repository's adoption and applicability;
 3. report each repository's first run and baseline its gaps;
 4. require trust-boundary lists and hostile-input tests for new boundaries;
-5. block new commit-scan and workflow violations only after this standard is
-   adopted, the repository's first-run findings are fixed or waived, and the
+5. block new commit-scan and workflow violations only after the repository's first-run findings are fixed or waived, and the
    owner approves its transition (Catylist ADR-0009 decision 8); and
 6. add the check to the repository ruleset only at that point.
 
@@ -218,3 +218,5 @@ of defect that these rules do not name.
 
 - 0.1 (2026-12-03): Initial draft from the code-noodling pilot. Reporting mode
   only.
+- 0.2 (2026-12-03): Adopted (Catylist ADR-0018). Reporting mode continues
+  until each repository's transition to enforcement is approved.
