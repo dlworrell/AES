@@ -80,7 +80,7 @@ AES does not own:
   credentials and sensitive files in commits; GitHub Actions workflow security;
   and fail-closed handling of hostile input, tested against a pinned reference
   corpus ([ADR-0003](adr/ADR-0003-AES-SEC-003-Repository-Security-Verification.md),
-  Proposed).
+  Accepted).
 
 `aes-manifest.yaml` is the machine-readable source for repository role,
 standard status, governing relationships, and compliance expectations.
