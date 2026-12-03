@@ -1,6 +1,6 @@
 # AES-100 – Engineering Mindset
 
-Status: Draft
+Status: Adopted
 
 ## Purpose
 

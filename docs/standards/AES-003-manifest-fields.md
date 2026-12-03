@@ -1,6 +1,6 @@
 # AES-003 Supporting Document: Manifest Field Requirements
 
-Status: Draft
+Status: Adopted
 Owner: AES
 Parent: AES-003 Repository Manifest Standard
 

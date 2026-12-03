@@ -1,6 +1,6 @@
 # AES-003 Supporting Document: Manifest Validation Requirements
 
-Status: Draft
+Status: Adopted
 Owner: AES
 Parent: AES-003 Repository Manifest Standard
 

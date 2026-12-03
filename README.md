@@ -62,10 +62,10 @@ AES does not own:
 ## Active core standards
 
 - [AES-DEV-001 — Development Principles and Check-In Discipline](standards/AES-DEV-001-development-principles-and-check-in-discipline.md)
-  is currently `draft` and is already used through project-local profiles and
+  is `adopted` and is already used through project-local profiles and
   AEMS evidence reporting.
 - [AES-BLD-001 — Native Build, Toolchain, and Distribution Parity](standards/AES-BLD-001-native-build-toolchain-and-distribution-parity.md)
-  is `draft` and defines CMake/CTest with Clang as the canonical developer and
+  is `adopted` and defines CMake/CTest with Clang as the canonical developer and
   analysis path, GNU Autotools with GCC as the independent portability and
   source-distribution path, and CI parity between them.
 - [AES-SEC-001 — Secure C and C++ Coding Rules](standards/AES-SEC-001-secure-c-cpp-coding-rules.md)
@@ -75,7 +75,8 @@ AES does not own:
   secret lifecycles, encrypted local state, platform hardening, and
   repository-data hygiene.
 - [AES-SEC-003 — Repository Secret Hygiene, CI Workflow Security, and Hostile-Input Verification](standards/AES-SEC-003-repository-secret-hygiene-workflow-security-and-hostile-input-verification.md)
-  is `draft` and evaluated in reporting mode only. It covers secrets, weak
+  is `adopted` and evaluated in reporting mode until each repository's
+  transition to enforcement is approved. It covers secrets, weak
   credentials and sensitive files in commits; GitHub Actions workflow security;
   and fail-closed handling of hostile input, tested against a pinned reference
   corpus ([ADR-0003](adr/ADR-0003-AES-SEC-003-Repository-Security-Verification.md),

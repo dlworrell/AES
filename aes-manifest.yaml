@@ -35,10 +35,10 @@ standards:
       status: foundation
     - id: AES-DEV-001
       path: standards/AES-DEV-001-development-principles-and-check-in-discipline.md
-      status: draft
+      status: adopted
     - id: AES-BLD-001
       path: standards/AES-BLD-001-native-build-toolchain-and-distribution-parity.md
-      status: draft
+      status: adopted
     - id: AES-SEC-001
       path: standards/AES-SEC-001-secure-c-cpp-coding-rules.md
       status: adopted
@@ -47,7 +47,7 @@ standards:
       status: adopted
     - id: AES-SEC-003
       path: standards/AES-SEC-003-repository-secret-hygiene-workflow-security-and-hostile-input-verification.md
-      status: draft
+      status: adopted
 compliance:
   required_profiles:
     - AES-DEV-001

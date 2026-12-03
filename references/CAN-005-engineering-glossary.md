@@ -1,6 +1,6 @@
 # CAN-005 – Engineering Glossary
 
-Status: Draft
+Status: Adopted
 
 ## Purpose
 
