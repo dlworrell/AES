@@ -1,6 +1,6 @@
 # AES-BLD-001: Native Build, Toolchain, and Distribution Parity
 
-Status: Draft
+Status: Adopted
 Version: 0.1.0
 Owner: AES
 Authority: Catylist `docs/adr/ADR-003-authority-chain.md`

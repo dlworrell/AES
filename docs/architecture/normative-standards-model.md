@@ -1,6 +1,6 @@
 # AES Normative Standards Model
 
-Status: Draft
+Status: Adopted
 Owner: AES
 Authority: Catylist
 Implemented by: AEMS
@@ -94,7 +94,7 @@ Minimum metadata includes:
 ```yaml
 id: AES-EXAMPLE-001
 title: Example Standard
-status: draft
+status: adopted
 version: 0.1.0
 owner: AES
 authority: Catylist

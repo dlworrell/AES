@@ -1,6 +1,6 @@
 # CAN-001 – Engineering Constitution
 
-Status: Draft
+Status: Adopted
 
 ## Purpose
 

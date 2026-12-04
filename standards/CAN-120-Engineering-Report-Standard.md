@@ -1,7 +1,7 @@
 ---
 id: CAN-120
 title: Engineering Report Standard
-status: draft
+status: adopted
 lifecycle: proposed
 type: standard
 owner: AES

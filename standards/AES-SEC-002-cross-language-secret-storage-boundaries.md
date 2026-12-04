@@ -298,7 +298,7 @@ An adopting repository MUST record:
 
 ## AEMS Enforcement Direction
 
-AEMS SHOULD ratchet this draft in reporting mode before blocking:
+AEMS SHOULD ratchet this standard in reporting mode before blocking:
 
 1. detect a local cross-language/storage profile;
 2. inventory FFI bridge files, direct-call escape paths, raw pointer
