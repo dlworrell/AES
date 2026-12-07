@@ -129,7 +129,7 @@ catylist tracks ecosystem-level lifecycle status.
 ## Document Status
 
 Lifecycle: Adopted
-Next State: Technical Review
+Next State: Active Enforcement, per repository after its approved transition (Catylist ADR-0018)
 Owner: AES
 Consumers: AEMS, repo_templates, project repositories
 Supersedes: None
