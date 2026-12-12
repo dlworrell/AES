@@ -2,7 +2,7 @@
 
 Status: Adopted
 Owner: AES
-Version: 0.3.0 (proposed)
+Version: 0.3.0
 
 ## Purpose
 
@@ -129,6 +129,6 @@ A Catylist governance back-pointer from the manifest to the Catylist inventory i
 
 ## Revision History
 
-- 0.3.0 (proposed): Adds the optional `licensing` declaration for repository default and path-override licensing decisions (Catylist ADR-0007 §2.4). Backward compatible: manifests without `licensing` are unchanged.
+- 0.3.0: Adds the optional `licensing` declaration for repository default and path-override licensing decisions (Catylist ADR-0007 §2.4). Backward compatible: manifests without `licensing` are unchanged. The document is adopted (Catylist ADR-0018); the `licensing` declaration itself stays proposed and report-only, as its section states.
 - 0.2.0: Added the optional `scopes` declaration and the explicit not-applicable form for governing standards (Catylist ADR-0004). Backward compatible: manifests without `scopes` are unchanged.
 - 0.1.0: Initial draft.

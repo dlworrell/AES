@@ -27,8 +27,9 @@ not replace either standard.
 
 ## Rule Levels
 
-- MUST: violation blocks acceptance unless waived, once this standard is
-  adopted and the repository's reporting baseline has been ratcheted.
+- MUST: violation blocks acceptance unless waived, once the repository's
+  reporting baseline has been ratcheted and its transition to enforcement
+  is approved.
 - SHOULD: expected default; deviation requires a recorded engineering reason.
 - MAY: permitted option.
 - BANNED: prohibited outside an explicitly reviewed exception.
