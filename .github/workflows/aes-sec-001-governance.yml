@@ -18,3 +18,14 @@ jobs:
     with:
       include_dangerous_primitives: true
       strict: true
+
+  release-gate-tests:
+    name: Release gate regression tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out AES
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run release workflow regression tests
+        run: python3 -m unittest discover -s tests -p test_release_workflow.py -v
