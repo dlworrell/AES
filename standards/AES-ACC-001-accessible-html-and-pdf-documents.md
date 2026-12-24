@@ -1,13 +1,13 @@
-# AES-ACC-001: Accessible HTML and PDF Documents
+# AES-ACC-001: Accessible Documents and Conversions
 
 Status: Proposed
-Version: 0.1
+Version: 0.2
 Owner: AES
 Decision: [ADR-0005](../adr/ADR-0005-AES-ACC-001-accessible-documents.md)
 Authority: Catylist ADR-002; Catylist Code of Conduct Law 6 (evidence)
 Implemented by: AEMS (`docs/engineering/AES-ACC-001-reporting-plan.md`), report-only
-Scope: HTML pages and PDF files that Catalyst project-owned repositories
-publish or release
+Scope: HTML, PDF, EPUB and Word files that Catalyst project-owned repositories
+publish or release, and the tools that convert one document format to another
 
 ## Purpose
 
@@ -31,6 +31,9 @@ federal agencies. These projects choose to meet it.
 7. **It stays true.** Accessibility is kept through every change, and rules
    follow current standards.
 
+8. **Nothing lost silently.** When a document changes format, everything in it
+   either comes through or is listed as missing.
+
 ## Rule Levels
 
 - MUST: violation blocks release unless waived, once the owner has approved
@@ -41,8 +44,8 @@ Until enforcement is approved, every rule is reported only.
 
 ## Floor
 
-- HTML and PDF files MUST meet WCAG 2.0 Levels A and AA, as Section 508
-  (E205.4) requires. The exceptions E205.4 gives non-web documents may be used
+- HTML, PDF, EPUB and Word files MUST meet WCAG 2.0 Levels A and AA, as
+  Section 508 (E205.4) requires. The exceptions E205.4 gives non-web documents may be used
   only at this level.
 - Security settings MUST NOT keep assistive technology out of a file.
 
@@ -57,6 +60,49 @@ Until enforcement is approved, every rule is reported only.
 - Pages MUST be readable without a mouse, and SHOULD be readable without
   scripts.
 - A PDF of 10 pages or more MUST have bookmarks.
+
+### EPUB
+
+- The pages inside an EPUB MUST meet the same bar as HTML.
+- An EPUB SHOULD conform to EPUB Accessibility 1.1 at WCAG 2.2 Level AA.
+- Its metadata MUST state the access modes, accessibility features and hazards,
+  and SHOULD add a plain-language summary. The metadata MUST be true.
+- An EPUB made from a paged source SHOULD keep that source's page numbers, with
+  a page list, and MUST name the source if it does.
+
+### Word
+
+- Headings, lists and tables MUST use Word's own styles and structures, not text
+  made to look like them.
+- Every data table MUST mark its header row, and every picture that carries
+  meaning MUST have alternative text.
+- The document MUST name its language and have a title.
+
+## Conversion
+
+These rules apply to any tool that opens a document in one format and writes it
+in another, whatever the starting format.
+
+- **Count what comes in.** A converter MUST record how many figures, figure
+  descriptions, tables, table cells, headings, list items, equations and web
+  links the source holds, and its language. Where the source cannot say, as with
+  a scan, a person's count is used.
+- **Use what is there.** If the source already has real text or structure, a
+  converter MUST use it. OCR is for sources, or parts of them, that have neither.
+- **Lose nothing silently.** Everything counted MUST come through as the matching
+  structure in the output, or be declared as lost, with where and why.
+- **Keep the words.** Without a translation, at least 95 percent of the source's
+  words MUST come through.
+- **Label the language it is in.** The output MUST name the language its text is
+  written in, not the language planned for it.
+- **Do not pass off guesses.** Text a tool writes, such as a drafted figure
+  description or an uncertain OCR reading, MUST be marked as unreviewed until a
+  person accepts it.
+- **Count again, separately.** A converter SHOULD refuse to finish when something
+  is lost and not declared. A separate check MUST compare the source and output,
+  so that no tool grades its own work.
+- **A declared loss is still a loss.** An output with one MUST NOT be called
+  complete or accessible.
 
 ## Reading Comfort
 
@@ -106,7 +152,8 @@ this standard. A project's own edition of such a file is covered.
 
 ## Verification
 
-AEMS runs the automated checks. A missing tool, an unreadable file or an empty
+AEMS runs the automated checks. Its reporting plan says which formats and rules
+are covered so far. A missing tool, an unreadable file or an empty
 scan is `indeterminate`, never a pass. Every report MUST name each standard and
 edition it checked, the criteria or clauses tested, what was not checked, and
 the checks that still need a person.
@@ -119,7 +166,9 @@ the checks that still need a person.
 | WCAG 2.0 (W3C, 2008) | The floor for HTML and PDF |
 | WCAG 2.2 (W3C, 2023; ISO/IEC 40500:2025) | The higher bar for HTML |
 | PDF/UA-1 (ISO 14289-1:2014) and PDF/UA-2 (ISO 14289-2:2024) | The higher bar for PDF |
+| EPUB Accessibility 1.1 (W3C, 2024) | The higher bar for EPUB |
 | EN 301 549 | European counterpart, watched for changes |
 | Matterhorn Protocol (PDF Association) | Splits PDF/UA checks between software and people |
 
+The conversion rules are Catalyst's own and cite no outside standard.
 These sources inform the rules. Naming them claims no conformance.

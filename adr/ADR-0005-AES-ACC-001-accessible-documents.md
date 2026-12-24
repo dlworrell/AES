@@ -1,4 +1,4 @@
-# ADR-0005: A Standard for Accessible HTML and PDF Documents
+# ADR-0005: A Standard for Accessible Documents and Conversions
 
 ## Status
 
@@ -20,6 +20,11 @@ them accessible, and no shared check exists. The owner asked for a test that
 applies Section 508 in full and reaches as far as it can toward his own
 accessibility principles (model framework, version 1.0, 2026-12-21).
 
+The owner's `engineering-docs-toolkit` exists to make documents accessible
+wherever they start. It was written without a shared specification. A trial on
+its pilot output showed that a conversion can look clean only because its
+figures, tables and headings are gone.
+
 Section 508 still points to WCAG 2.0, published in 2008. Meeting it leaves out
 later work on phones, low vision and touch, and PDF/UA.
 
@@ -32,7 +37,10 @@ later work on phones, low vision and touch, and PDF/UA.
 4. Require people to check what software cannot, and forbid claims of
    accessibility from automated results alone.
 5. Make every waiver temporary.
-6. Leave the scanners to AEMS and start in report-only mode.
+6. Cover EPUB and Word as well as HTML and PDF.
+7. Add a conversion rule: nothing is lost silently. The converter counts and
+   declares, and AEMS counts again separately.
+8. Leave the scanners to AEMS and start in report-only mode.
 
 ## Alternatives Considered
 
@@ -41,10 +49,15 @@ later work on phones, low vision and touch, and PDF/UA.
   floor, and it says little about PDF structure.
 - **Require full PDF/UA now.** Rejected for now. The current checks cover only
   part of it, so the standard says SHOULD.
+- **Check only the output of a conversion.** Rejected. It cannot see what is
+  missing.
 
 ## Consequences
 
-- Published HTML and PDF files gain one shared definition and one shared check.
+- Published files gain one shared definition and shared checks.
+- `engineering-docs-toolkit` gains a specification to build to. Its reader for
+  each format fills the same document model, so the conversion rule applies to
+  all of them.
 - Authors spend time on tags, text alternatives and testing with people.
 - No repository is blocked until the standard is adopted and the owner approves
   enforcement there.

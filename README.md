@@ -84,9 +84,10 @@ AES does not own:
 
 ## Proposed standards
 
-- [AES-ACC-001 — Accessible HTML and PDF Documents](standards/AES-ACC-001-accessible-html-and-pdf-documents.md)
+- [AES-ACC-001 — Accessible Documents and Conversions](standards/AES-ACC-001-accessible-html-and-pdf-documents.md)
   is `proposed` and report-only. It sets a Section 508 floor and a higher bar
-  for published files ([ADR-0005](adr/ADR-0005-AES-ACC-001-accessible-documents.md)).
+  for published files, and requires that conversions lose nothing silently
+  ([ADR-0005](adr/ADR-0005-AES-ACC-001-accessible-documents.md)).
 
 `aes-manifest.yaml` is the machine-readable source for repository role,
 standard status, governing relationships, and compliance expectations.
