@@ -171,9 +171,10 @@ AEMS should automate assessment where practical. Engineering judgment remains wi
 ### Informative References
 
 - CAT-001 Catalyst Engineering Ecosystem.
-- ISO 9001 - Quality Management Systems.
-- ISO/IEC/IEEE 12207 - Software Life Cycle Processes.
-- ISO/IEC/IEEE 15288 - System Life Cycle Processes.
+- ISO 9001:2026 - Quality Management Systems.
+- ISO/IEC/IEEE 12207:2026 - Software Life Cycle Processes.
+- ISO/IEC/IEEE 15288:2023 - System Life Cycle Processes.
+- [External standards register](../../references/external-standards-register.md) (editions and links).
 
 ## Related Specifications
 
@@ -187,6 +188,7 @@ AEMS should automate assessment where practical. Engineering judgment remains wi
 | Version | Status | Description |
 |---|---|---|
 | 0.1.0 | Draft Complete | Initial Project Zero standard. |
+| 0.1.0 | Adopted | 2026-12-23: informative references give editions (ADR-0004). No requirement changed. |
 
 ## Document Status
 

@@ -313,6 +313,10 @@ No new C or C++ code may be merged unless it:
 - SEI CERT C Coding Standard
 - SEI CERT C++ Coding Standard
 - MITRE CWE Top 25 Most Dangerous Software Weaknesses
+- ISO/IEC 9899, the C language, in the edition the repository declares
+- MISRA C:2025, for firmware and safety-related C
+- NIST SP 800-218 (SSDF 1.1)
+- [External standards register](../references/external-standards-register.md) (editions and links)
 - CISA/NSA memory-safety guidance
 
 ## Related Documents
@@ -327,4 +331,6 @@ This standard SHOULD be reviewed whenever the ecosystem adds a new native-code p
 
 ## Revision History
 
+- 2026-12-23: Added external standards references (ADR-0004). No requirement
+  changed.
 - 2026-10-16: Scope-aware adoption. A declared governed project scope satisfies the profile, waiver, and review-disposition obligations for the files it owns; the repository-level remainder stays covered at repository level. Authority: Catylist ADR-0004.

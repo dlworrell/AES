@@ -100,7 +100,9 @@ standard status, governing relationships, and compliance expectations.
 - `research/`: investigations and proposed methods;
 - `case-studies/`: operational lessons;
 - `templates/`: document and rule templates;
-- `references/`: external influences and source material.
+- `references/`: external influences and source material, including the
+  [external standards register](references/external-standards-register.md)
+  ([ADR-0004](adr/ADR-0004-external-standards-alignment.md)).
 
 ## Current status
 
