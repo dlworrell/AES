@@ -111,9 +111,10 @@ catylist tracks ecosystem-level lifecycle status.
 - CAT-001 Catalyst Engineering Ecosystem.
 - AES-002 Project Zero Standard. (Forward reference)
 - AES-003 Repository Manifest Standard. (Forward reference)
-- ISO 9001 - Quality Management Systems.
-- ISO/IEC/IEEE 12207 - Software Life Cycle Processes.
-- ISO/IEC/IEEE 15288 - System Life Cycle Processes.
+- ISO 9001:2026 - Quality Management Systems.
+- ISO/IEC/IEEE 12207:2026 - Software Life Cycle Processes.
+- ISO/IEC/IEEE 15288:2023 - System Life Cycle Processes.
+- [External standards register](../../references/external-standards-register.md) (editions and links).
 
 ## Related Documents
 
@@ -125,6 +126,7 @@ catylist tracks ecosystem-level lifecycle status.
 | Version | Status | Description |
 |---|---|---|
 | 0.1.0 | Draft Complete | Initial repository lifecycle specification. |
+| 0.1.0 | Adopted | 2026-12-23: informative references give editions (ADR-0004). No requirement changed. |
 
 ## Document Status
 

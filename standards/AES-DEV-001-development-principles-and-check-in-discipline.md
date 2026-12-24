@@ -345,7 +345,21 @@ AEMS enforcement should ratchet:
 
 Prefer systems that are understandable, observable, auditable, recoverable, and secure over systems that are merely clever.
 
+## References
+
+These inform this standard and add no requirement:
+
+- ISO/IEC/IEEE 12207:2026, software life cycle processes
+- ISO/IEC/IEEE 42010:2022, architecture description, for ADRs
+- IEEE 1012-2024, verification and validation, for evidence
+- ISO/IEC/IEEE 29119 series, software testing
+- NIST SP 800-218 (SSDF 1.1), secure software development
+
+Links and status: [External standards register](../references/external-standards-register.md).
+
 ## Revision History
 
+- 2026-12-23: Added external standards references (ADR-0004). No requirement
+  changed.
 - 2026-10-16: Added default-branch integrity requirements AES-DEV-001-R001 to
   R007 per Catylist ADR-0006.

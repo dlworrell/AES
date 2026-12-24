@@ -198,6 +198,8 @@ repository.
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 - MITRE CWE-20 (improper input validation), CWE-22 (path traversal), CWE-78
   (OS command injection) and CWE-798 (hard-coded credentials)
+- NIST SP 800-218 (SSDF 1.1), SLSA 1.2 and OWASP ASVS 5.0: see the
+  [external standards register](../references/external-standards-register.md)
 
 ## Related Documents
 
@@ -221,3 +223,5 @@ of defect that these rules do not name.
   only.
 - 0.2 (2026-12-03): Adopted (Catylist ADR-0018). Reporting mode continues
   until each repository's transition to enforcement is approved.
+- 2026-12-23: Added external standards references (ADR-0004). No requirement
+  changed.
