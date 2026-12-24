@@ -54,7 +54,7 @@ Until enforcement is approved, every rule is reported only.
 - HTML MUST meet WCAG 2.2 Levels A and AA.
 - A PDF MUST be tagged and SHOULD conform to PDF/UA (ISO 14289).
 - Text MUST be real text that can be selected, copied and read by software.
-- Mathematics MUST have a spoken form, and SHOULD carry MathML.
+- Mathematics MUST follow the Mathematics rules below.
 - Text MUST NOT be cut off when a reader doubles the text size alone.
 - Pages MUST respect the reader's reduced-motion setting.
 - Pages MUST be readable without a mouse, and SHOULD be readable without
@@ -77,6 +77,24 @@ Until enforcement is approved, every rule is reported only.
 - Every data table MUST mark its header row, and every picture that carries
   meaning MUST have alternative text.
 - The document MUST name its language and have a title.
+
+## Mathematics
+
+- **MathML is what readers get.** In HTML and EPUB, every equation MUST be real
+  MathML, with its fractions, roots, powers and matrices marked. LaTeX code
+  placed inside MathML as text is not MathML.
+- **LaTeX is what authors write.** Where an equation started as LaTeX, the source
+  SHOULD be kept beside the MathML as an annotation, so it can be checked and
+  reused.
+- **PDF:** each equation MUST be tagged as a formula with a text alternative or
+  attached MathML, and SHOULD have the MathML. A PDF made with LaTeX SHOULD be
+  built with LaTeX's tagging turned on.
+- **Word:** equations MUST be Word equations, not pictures or typed symbols.
+- **Pictures of equations** MUST be converted, or declared as lost. A guess from
+  OCR stays marked as unreviewed until a person accepts it.
+- **What cannot be converted** MUST be declared, not left on the page as code.
+- A person who reads the notation MUST check that the equations are right, by
+  listening or in braille where possible.
 
 ## Conversion
 
@@ -167,6 +185,7 @@ the checks that still need a person.
 | WCAG 2.2 (W3C, 2023; ISO/IEC 40500:2025) | The higher bar for HTML |
 | PDF/UA-1 (ISO 14289-1:2014) and PDF/UA-2 (ISO 14289-2:2024) | The higher bar for PDF |
 | EPUB Accessibility 1.1 (W3C, 2024) | The higher bar for EPUB |
+| MathML 3 (W3C; ISO/IEC 40314) | The form of mathematics for readers |
 | EN 301 549 | European counterpart, watched for changes |
 | Matterhorn Protocol (PDF Association) | Splits PDF/UA checks between software and people |
 

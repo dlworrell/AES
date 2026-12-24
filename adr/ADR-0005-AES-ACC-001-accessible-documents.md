@@ -40,7 +40,9 @@ later work on phones, low vision and touch, and PDF/UA.
 6. Cover EPUB and Word as well as HTML and PDF.
 7. Add a conversion rule: nothing is lost silently. The converter counts and
    declares, and AEMS counts again separately.
-8. Leave the scanners to AEMS and start in report-only mode.
+8. Give readers MathML and keep LaTeX as the author's source. LaTeX code shown
+   as text does not count as accessible mathematics.
+9. Leave the scanners to AEMS and start in report-only mode.
 
 ## Alternatives Considered
 
