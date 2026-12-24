@@ -82,6 +82,13 @@ AES does not own:
   corpus ([ADR-0003](adr/ADR-0003-AES-SEC-003-Repository-Security-Verification.md),
   Accepted).
 
+## Proposed standards
+
+- [AES-ACC-001 — Accessible Documents and Conversions](standards/AES-ACC-001-accessible-html-and-pdf-documents.md)
+  is `proposed` and report-only. It sets a Section 508 floor and a higher bar
+  for published files, and requires that conversions lose nothing silently
+  ([ADR-0005](adr/ADR-0005-AES-ACC-001-accessible-documents.md)).
+
 `aes-manifest.yaml` is the machine-readable source for repository role,
 standard status, governing relationships, and compliance expectations.
 
