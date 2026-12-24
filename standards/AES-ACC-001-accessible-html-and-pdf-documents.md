@@ -52,6 +52,7 @@ Until enforcement is approved, every rule is reported only.
 - A PDF MUST be tagged and SHOULD conform to PDF/UA (ISO 14289).
 - Text MUST be real text that can be selected, copied and read by software.
 - Mathematics MUST have a spoken form, and SHOULD carry MathML.
+- Text MUST NOT be cut off when a reader doubles the text size alone.
 - Pages MUST respect the reader's reduced-motion setting.
 - Pages MUST be readable without a mouse, and SHOULD be readable without
   scripts.
@@ -106,8 +107,9 @@ this standard. A project's own edition of such a file is covered.
 ## Verification
 
 AEMS runs the automated checks. A missing tool, an unreadable file or an empty
-scan is `indeterminate`, never a pass. Reports list the checks that still need
-a person.
+scan is `indeterminate`, never a pass. Every report MUST name each standard and
+edition it checked, the criteria or clauses tested, what was not checked, and
+the checks that still need a person.
 
 ## External Standards
 
