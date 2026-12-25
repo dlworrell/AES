@@ -48,6 +48,10 @@ standards:
     - id: AES-SEC-003
       path: standards/AES-SEC-003-repository-secret-hygiene-workflow-security-and-hostile-input-verification.md
       status: adopted
+  proposed:
+    - id: AES-ACC-001
+      path: standards/AES-ACC-001-accessible-html-and-pdf-documents.md
+      status: proposed
 compliance:
   required_profiles:
     - AES-DEV-001

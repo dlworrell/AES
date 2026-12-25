@@ -472,6 +472,8 @@ binaries.
   <https://www.gnu.org/software/libtool/manual/>
 - GNU Make manual:
   <https://www.gnu.org/software/make/manual/>
+- ISO/IEC 9899 (C), IEEE Std 1003.1-2024 (POSIX) and SLSA 1.2: see the
+  [external standards register](../references/external-standards-register.md)
 
 ## Related Documents
 
@@ -482,3 +484,5 @@ binaries.
 ## Revision History
 
 - 0.1.0: Initial CMake/Clang authority and GNU build-parity draft.
+- 2026-12-23: Added external standards references (ADR-0004). No requirement
+  changed.
