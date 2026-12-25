@@ -189,5 +189,8 @@ the checks that still need a person.
 | EN 301 549 | European counterpart, watched for changes |
 | Matterhorn Protocol (PDF Association) | Splits PDF/UA checks between software and people |
 
+Links and status:
+[External standards register](../references/external-standards-register.md).
+
 The conversion rules are Catalyst's own and cite no outside standard.
 These sources inform the rules. Naming them claims no conformance.
