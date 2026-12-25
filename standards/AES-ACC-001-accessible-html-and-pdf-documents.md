@@ -1,7 +1,7 @@
 # AES-ACC-001: Accessible Documents and Conversions
 
 Status: Proposed
-Version: 0.2
+Version: 0.2.1
 Owner: AES
 Decision: [ADR-0005](../adr/ADR-0005-AES-ACC-001-accessible-documents.md)
 Authority: Catylist ADR-002; Catylist Code of Conduct Law 6 (evidence)
@@ -180,14 +180,25 @@ the checks that still need a person.
 
 | Standard | Use here |
 |---|---|
-| Revised Section 508, 36 CFR 1194 (E205.4) | Source of the floor |
-| WCAG 2.0 (W3C, 2008) | The floor for HTML and PDF |
+| Revised Section 508, 36 CFR 1194 (2017 rule, E205.4) | Source of the floor |
+| WCAG 2.0 (W3C, 2008) | The floor for HTML, PDF, EPUB and Word |
 | WCAG 2.2 (W3C, 2023; ISO/IEC 40500:2025) | The higher bar for HTML |
 | PDF/UA-1 (ISO 14289-1:2014) and PDF/UA-2 (ISO 14289-2:2024) | The higher bar for PDF |
 | EPUB Accessibility 1.1 (W3C, 2024) | The higher bar for EPUB |
-| MathML 3 (W3C; ISO/IEC 40314) | The form of mathematics for readers |
-| EN 301 549 | European counterpart, watched for changes |
-| Matterhorn Protocol (PDF Association) | Splits PDF/UA checks between software and people |
+| MathML 3.0, 2nd edition (W3C, 2014; ISO/IEC 40314:2016) | The form of mathematics for readers |
+| EN 301 549 V4.1.1 (2026-09) | European counterpart, watched for changes |
+| Matterhorn Protocol 1.1 (PDF Association) | Splits PDF/UA-1 checks between software and people |
+
+Links and status:
+[External standards register](../references/external-standards-register.md).
 
 The conversion rules are Catalyst's own and cite no outside standard.
 These sources inform the rules. Naming them claims no conformance.
+
+## Revision History
+
+| Version | Status | Description |
+|---|---|---|
+| 0.1 | Proposed | 2026-12-23: accessible HTML and PDF, with a Section 508 floor and a higher Catalyst bar (ADR-0005). |
+| 0.2 | Proposed | 2026-12-24: added EPUB, Word, conversion and mathematics rules. |
+| 0.2.1 | Proposed | 2026-12-24: external standards give editions and link to the register. No requirement changed. |
