@@ -181,7 +181,7 @@ the checks that still need a person.
 | Standard | Use here |
 |---|---|
 | Revised Section 508, 36 CFR 1194 (E205.4) | Source of the floor |
-| WCAG 2.0 (W3C, 2008) | The floor for HTML and PDF |
+| WCAG 2.0 (W3C, 2008) | The floor for HTML, PDF, EPUB and Word |
 | WCAG 2.2 (W3C, 2023; ISO/IEC 40500:2025) | The higher bar for HTML |
 | PDF/UA-1 (ISO 14289-1:2014) and PDF/UA-2 (ISO 14289-2:2024) | The higher bar for PDF |
 | EPUB Accessibility 1.1 (W3C, 2024) | The higher bar for EPUB |
