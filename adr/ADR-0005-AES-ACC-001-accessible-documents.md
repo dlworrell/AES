@@ -11,7 +11,7 @@ Date: 2026-12-23
 Decision authority: Donovan Worrell
 AI-assisted drafting: Claude; no independent review asserted (Catylist ADR-0007 §2.6).
 Authority: Catylist ADR-002 (AES owns engineering standards)
-Numbering: ADR-0002 is reserved, and ADR-0004 is in review.
+Numbering: ADR-0002 is reserved, and ADR-0004 is accepted.
 
 ## Context
 

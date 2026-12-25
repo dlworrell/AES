@@ -19,8 +19,8 @@ assessed or certified against any standard here.
 **Use** has three values:
 
 - **Reference:** AES draws on it. It creates no obligation.
-- **Technical basis:** code or hardware in a repository is written to it, so
-  it decides what correct behaviour is, in the edition that repository names.
+- **Technical basis:** code, hardware or published documents in a repository
+  are written to it, so it decides what correct behaviour is, in the edition that repository names.
 - **Candidate:** worth adopting parts of. An AES change is needed first.
 
 **Access** is *free* when the publisher offers the text at no charge, and
@@ -63,7 +63,15 @@ assessed or certified against any standard here.
 
 | Standard | Covers | Supports | Use | Access |
 |---|---|---|---|---|
-| [WCAG 2.2](https://www.w3.org/TR/WCAG22/), also ISO/IEC 40500:2025 | Web accessibility | Web pages; the Just-a-Geek-LLC site already aims for AA contrast | Candidate | Free |
+| [Revised Section 508 Standards](https://www.access-board.gov/ict/), 36 CFR Part 1194 (2017 rule), clause E205.4 | Accessible electronic content for U.S. federal agencies | AES-ACC-001, source of the floor. It does not bind these projects, which choose to meet it. | Reference | Free |
+| [WCAG 2.0](https://www.w3.org/TR/WCAG20/) (2008) | Web accessibility. Later editions exist; this is the one Section 508 names. | AES-ACC-001, the floor for HTML, PDF, EPUB and Word | Technical basis | Free |
+| [WCAG 2.2](https://www.w3.org/TR/WCAG22/), also ISO/IEC 40500:2025 | Web accessibility | AES-ACC-001, the higher bar for HTML and the pages inside an EPUB; the Just-a-Geek-LLC site | Technical basis | Free |
+| [ISO 14289-1:2014](https://www.iso.org/standard/64599.html), PDF/UA-1 | Accessible PDF, for PDF 1.7 | AES-ACC-001, the higher bar for PDF | Technical basis | [Free from the PDF Association](https://www.pdfa-inc.org/product/pdf-ua-bundle/) |
+| [ISO 14289-2:2024](https://www.iso.org/standard/82278.html), PDF/UA-2 | Accessible PDF, for PDF 2.0 | AES-ACC-001, the higher bar for PDF | Technical basis | [Free from the PDF Association](https://www.pdfa-inc.org/product/pdf-ua-bundle/) |
+| [Matterhorn Protocol 1.1](https://pdfa.org/download-area/publications/Matterhorn-Protocol-1-1.pdf) (PDF Association) | Tests for PDF/UA-1, split between software and people. It does not cover PDF/UA-2. | AES-ACC-001, checks by people | Reference | Free |
+| [EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/) (W3C, 2024) | Accessible EPUB publications and their metadata | AES-ACC-001, the higher bar for EPUB | Technical basis | Free |
+| [MathML 3.0, 2nd edition](https://www.w3.org/TR/MathML3/) (W3C, 2014), also [ISO/IEC 40314:2016](https://www.iso.org/standard/58439.html) | Mathematics as markup. MathML 4 is a W3C Working Draft and is not used. | AES-ACC-001, the form of mathematics for readers | Technical basis | Free from W3C |
+| [EN 301 549 V4.1.1](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) (2026-09) | European accessibility requirements for ICT. When this row was added, EU law still cited V3.2.1 (2021). | AES-ACC-001, watched for changes | Reference | Free |
 | [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) with [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) | The meaning of MUST, SHOULD and MAY | Requirement levels in every AES standard | Reference | Free |
 
 ## Standards not to cite as current
@@ -82,6 +90,8 @@ assessed or certified against any standard here.
 - Editions were confirmed from publisher pages where one was available. For
   IEEE 1012 the source is a standards reseller, and for ISO/IEC 9899 and the
   dates of 29119 parts 2 to 4 it is secondary sources.
+- The accessibility rows AES-ACC-001 relies on were added and checked on
+  2026-12-24. The other rows were last checked on the date at the top.
 - Paid standards have not been read for this register. Their entries rest on
   the published scope and abstract. Buy and read the text before adopting any
   requirement from one.
@@ -89,3 +99,6 @@ assessed or certified against any standard here.
 ## Revision History
 
 - 2026-12-23: Created under ADR-0004.
+- 2026-12-24: Added the standards AES-ACC-001 relies on and moved WCAG 2.2 from
+  Candidate to Technical basis. "Technical basis" now also covers published
+  documents.
