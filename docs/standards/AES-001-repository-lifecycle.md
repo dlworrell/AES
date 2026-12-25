@@ -2,7 +2,7 @@
 
 Status: Adopted
 Owner: AES
-Version: 0.1.0
+Version: 0.1.1
 
 ## Purpose
 
@@ -126,7 +126,8 @@ catylist tracks ecosystem-level lifecycle status.
 | Version | Status | Description |
 |---|---|---|
 | 0.1.0 | Draft Complete | Initial repository lifecycle specification. |
-| 0.1.0 | Adopted | 2026-12-23: informative references give editions (ADR-0004). No requirement changed. |
+| 0.1.0 | Adopted | 2026-12-03: status changed from Draft Complete by Catylist ADR-0018, decision 2. No requirement changed. |
+| 0.1.1 | Adopted | 2026-12-23: informative references give editions (ADR-0004). No requirement changed. |
 
 ## Document Status
 
