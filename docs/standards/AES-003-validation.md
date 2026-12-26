@@ -61,7 +61,8 @@ Validation should report:
 - a `manifest_version` whose major version is not supported;
 - a Project Zero state that AES-002 does not define;
 - a declared Project Zero state later than the evidence supports;
-- an evidence or certification path that is absolute, contains `..` or does not exist;
+- any path in the manifest that is absolute or contains `..`, including `evidence.output_root`;
+- a path to existing evidence that does not exist, such as `project_zero.certification.evidence` or a standard's `evidence` entry. `evidence.output_root` is where evidence will be written, so it need not exist;
 - an accepted deferral without an `id`, `requirement`, `rationale`, `owner` or `intended_resolution`;
 - a class or inventory revision that differs from the Catylist inventory, when the manifest gives them.
 
