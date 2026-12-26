@@ -51,14 +51,15 @@ These fields are optional.
 |---|---|
 | `automation.enabled_modules` | Capabilities the repository asks AEMS to run. AEMS publishes the names it supports |
 | `automation.template_revision` | The `repo_templates` revision the repository was created from |
-| `evidence.output_root` | Where generated evidence goes, relative to the repository root, without `..` |
+| `evidence.output_root` | Where generated evidence goes, relative to the repository root, without `..`. It need not exist yet |
 | `evidence.formats` | Evidence formats to keep, for example `json` and `markdown` |
 
 ## Governance Back-Pointer
 
 These fields tie a manifest to its entry in the Catylist inventory
-(`inventory/repositories.json`). They are optional until
-[Catylist #18](https://github.com/dlworrell/Catylist/issues/18) is done.
+(`inventory/repositories.json`). The
+inventory has had a revision since Catylist ADR-0022. They stay optional until
+the owner makes them required.
 
 | Key | Meaning |
 |---|---|
@@ -197,5 +198,3 @@ licensing:
       copyright: 2026 Donovan Worrell
       license: CC-BY-4.0
 ```
-
-A Catylist governance back-pointer is planned under dlworrell/Catylist#18 and is not defined here.
