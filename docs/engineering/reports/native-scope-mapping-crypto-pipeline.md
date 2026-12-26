@@ -12,6 +12,7 @@ Tracker: [AES #13](https://github.com/dlworrell/AES/issues/13), task 3
 | Scope | `crypto_pipeline/` in dlworrell/code-noodling at `55a253f` (`main`) |
 | AES-SEC-001 | `standards/AES-SEC-001-secure-c-cpp-coding-rules.md`, last changed in `9ddb98b` |
 | AES-SEC-002 | `standards/AES-SEC-002-cross-language-secret-storage-boundaries.md`, last changed in `bb6bd33` |
+| AEMS scanner | `scripts/aes_sec_001_scan.py` at `b37d31c32064151c953df12f7434a963f909230a` |
 
 The scope is experimental C11 arithmetic with Python test tools. Its README says
 that its arithmetic must not process keys or other secrets.
@@ -76,9 +77,12 @@ Work for code-noodling, not for AES:
 
 ## Reproduce
 
-From a checkout of code-noodling at `55a253f`, with AEMS next to it:
+From a checkout of code-noodling at `55a253f`, with a checkout of AEMS at
+`b37d31c32064151c953df12f7434a963f909230a` next to it. A later scanner can have
+other rules and give other counts:
 
 ```sh
+git -C ../AEMS checkout b37d31c32064151c953df12f7434a963f909230a
 python3 ../AEMS/scripts/aes_sec_001_scan.py crypto_pipeline \
   --repo-name dlworrell/code-noodling --include-dangerous-primitives \
   --strict --strict-review-ratchet --format markdown
