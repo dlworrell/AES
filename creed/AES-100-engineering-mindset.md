@@ -57,6 +57,15 @@ Improvement includes:
 
 Improvement must be earned by observation and understanding.
 
+## Prefer Proven Solutions
+
+Use a solution that is known to work before inventing one. When a new idea is
+needed, record what the known ones do not meet.
+
+The habit follows Freeman Dyson's remark on good engineers, recorded with its
+source and limits in the
+[naming and lineage notes](../references/naming-and-lineage-notes.md#freeman-dyson-on-original-ideas).
+
 ## Engineering Conduct
 
 A contributor working under AES should:
