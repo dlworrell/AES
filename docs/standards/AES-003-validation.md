@@ -53,6 +53,20 @@ When a manifest declares `licensing`, validation should report:
 
 Until AES adopts this declaration from pilot evidence, these results are report-only (Catylist ADR-0007 §2.5).
 
+## Field Validation
+
+Validation should report:
+
+- each required field that is missing, by its key;
+- a `manifest_version` whose major version is not supported;
+- a Project Zero state that AES-002 does not define;
+- a declared Project Zero state later than the evidence supports;
+- an evidence or certification path that is absolute, contains `..` or does not exist;
+- an accepted deferral without an `id`, `requirement`, `rationale`, `owner` or `intended_resolution`;
+- a class or inventory revision that differs from the Catylist inventory, when the manifest gives them.
+
+The [examples](examples/AES-003/README.md) show expected results.
+
 ## Validation Results
 
 Validation should produce a repeatable result that can be preserved as engineering evidence.

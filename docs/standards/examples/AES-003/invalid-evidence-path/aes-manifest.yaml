@@ -1,0 +1,21 @@
+# Example data. This repository does not exist.
+manifest_version: 1.0.0
+repository:
+  id: example
+  name: example
+  owner: example
+  role: example-project
+  ownership: project-owned
+  lifecycle: active
+  primary_branch: main
+  issue_tracker: https://example.invalid/issues
+documentation:
+  authority: local
+standards:
+  applicable:
+    - AES-002
+    - AES-003
+project_zero:
+  state: METADATA
+evidence:
+  output_root: ../outside
