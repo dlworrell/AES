@@ -58,6 +58,11 @@ Lineage entries should support traceability, not nostalgia.
 
 If an influence affects a standard, decision record, architecture, glossary term, template, or research direction, the affected document should reference the lineage entry or explain the relationship directly.
 
+## Entries
+
+The [naming and lineage notes](naming-and-lineage-notes.md) hold the recorded
+entries.
+
 ## Non-Authority Clause
 
 No lineage source is sacred.
