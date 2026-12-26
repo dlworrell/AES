@@ -1,11 +1,17 @@
+manifest_version: 1.0.0
 schema_version: 1
 repository:
+  id: AES
   name: AES
   full_name: dlworrell/AES
+  owner: dlworrell
+  class: authority
   role: engineering-standards-authority
   ownership: project-owned
   lifecycle: active
   maturity: foundation
+  primary_branch: main
+  issue_tracker: https://github.com/dlworrell/AES/issues
   documentation_authority: local
   authoritative_paths:
     - README.md
@@ -18,6 +24,7 @@ repository:
     - references
 governance:
   authority_repository: dlworrell/Catylist
+  inventory_revision: 1
   authority_document: docs/adr/ADR-003-authority-chain.md
   managed_by: dlworrell/AEMS
   dependency_direction:
@@ -30,6 +37,15 @@ governance:
       - dlworrell/atarix
       - dlworrell/JAG
 standards:
+  # The standards that govern this repository. The lists after it are the
+  # standards it publishes.
+  applicable:
+    - AES-002
+    - AES-003
+    - AES-BLD-001
+    - AES-DEV-001
+    - AES-SEC-001
+    - AES-SEC-003
   core:
     - id: AES-000
       status: foundation
@@ -52,6 +68,9 @@ standards:
     - id: AES-ACC-001
       path: standards/AES-ACC-001-accessible-html-and-pdf-documents.md
       status: proposed
+project_zero:
+  state: METADATA
+  accepted_deferrals: []
 compliance:
   required_profiles:
     - AES-DEV-001
