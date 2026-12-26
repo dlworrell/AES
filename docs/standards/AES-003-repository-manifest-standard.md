@@ -83,6 +83,8 @@ AEMS should treat the manifest as the primary machine-readable entry point for r
 
 The present format is `1.0.0`. Older manifests that give only `schema_version: 1` use the same format.
 
+`1.0.0` is the first version this section applies to. AES-003 0.4.0 made the core fields required while it defined `1.0.0`, so there was no earlier numbered format to break and the major version stays at 1. AES-003 had always named those fields; 0.4.0 fixed their keys. A manifest that lacks one still parses, and the gap is reported. From here on, making another field required is a major change.
+
 ## Standard Applicability
 
 Wherever a manifest lists the standards that govern a repository or a governed project scope, each listed standard is either applicable or explicitly not applicable.
@@ -129,7 +131,7 @@ Per ADR-0007 §2.5, this declaration is proposed for report-only use in pilot sc
 
 ## Governance Back-Pointer
 
-A manifest may name its governing repository, its Catylist class and the inventory revision it was checked against. The [field reference](AES-003-manifest-fields.md#governance-back-pointer) defines the keys. They become required only when Catylist completes dlworrell/Catylist#18 and the owner approves it.
+A manifest may name its governing repository, its Catylist class and the inventory revision it was checked against. The [field reference](AES-003-manifest-fields.md#governance-back-pointer) defines the keys. They stay optional until the owner makes them required.
 
 ## Examples
 
