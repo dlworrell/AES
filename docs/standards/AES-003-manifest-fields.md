@@ -10,20 +10,64 @@ Define the initial field set expected in a Catalyst repository manifest.
 
 ## Core Fields
 
-A governed repository should provide fields for:
+A governed repository's manifest shall provide these fields. The older keys stay
+valid. New manifests should use the first key.
 
-- manifest version
-- repository identifier
-- repository name
-- repository owner
-- repository role
-- lifecycle state
-- Project Zero state
-- applicable AES standards
-- primary branch
-- issue tracker
+| Field | Key | Older keys also accepted |
+|---|---|---|
+| Manifest version | `manifest_version` | `schema_version` |
+| Repository identifier | `repository.id` | `repository.identifier`, `repository.full_name` |
+| Repository name | `repository.name` | |
+| Repository owner | `repository.owner` | `owner` |
+| Repository role | `repository.role` | |
+| Lifecycle state (AES-001) | `repository.lifecycle` | `lifecycle.state` |
+| Project Zero state (AES-002) | `project_zero.state` | `repository.project_zero_state` |
+| Applicable AES standards | `standards.applicable` | `applicable_standards` |
+| Primary branch | `repository.primary_branch` | `repository.default_branch`, `primary_branch` |
+| Issue tracker | `repository.issue_tracker` | `links.issues`, `issue_tracker` |
+
+To leave the `CLASSIFICATION` state of AES-002, a manifest shall also provide:
+
+| Field | Key | Older keys also accepted |
+|---|---|---|
+| Ownership class | `repository.ownership` | `classification.ownership` |
+| Documentation authority | `documentation.authority` | `repository.documentation_authority`, `authority.documentation` |
 
 These fields provide the minimum information needed for repository discovery, lifecycle reporting, and AEMS inspection.
+
+## Certification Fields
+
+| Key | Required | Meaning |
+|---|---|---|
+| `project_zero.certification.status` | to leave `CERTIFICATION` | `approved` once the owner has approved the record. Any other value means not approved |
+| `project_zero.certification.evidence` | to leave `CERTIFICATION` | Path of the certification record, relative to the repository root |
+| `project_zero.accepted_deferrals` | no | List of deferrals. Each has `id`, `requirement`, `rationale`, `owner` and `intended_resolution` |
+
+## Capability and Evidence Fields
+
+These fields are optional.
+
+| Key | Meaning |
+|---|---|
+| `automation.enabled_modules` | Capabilities the repository asks AEMS to run. AEMS publishes the names it supports |
+| `automation.template_revision` | The `repo_templates` revision the repository was created from |
+| `evidence.output_root` | Where generated evidence goes, relative to the repository root, without `..` |
+| `evidence.formats` | Evidence formats to keep, for example `json` and `markdown` |
+
+## Governance Back-Pointer
+
+These fields tie a manifest to its entry in the Catylist inventory
+(`inventory/repositories.json`). They are optional until
+[Catylist #18](https://github.com/dlworrell/Catylist/issues/18) is done.
+
+| Key | Meaning |
+|---|---|
+| `governance.authority_repository` | The governing repository, `dlworrell/Catylist` |
+| `repository.class` | The class the inventory gives this repository |
+| `governance.inventory_revision` | The revision the inventory declared when this manifest was last checked against it. It is not a commit SHA |
+
+If the manifest and the inventory disagree, the inventory wins and the
+disagreement is reported.
 
 ## Supplemental Fields
 
@@ -50,6 +94,7 @@ A manifest that lists the standards governing a repository or a governed project
 | `id` | yes | The standard identifier, for example `AES-SEC-001` |
 | `applicability` | yes | `applicable` or `not-applicable` |
 | `reason` | when `not-applicable` | Why the standard does not apply, for example the absence of a C or C++ surface |
+| `revision` | no | The version of the standard the repository adopted |
 | `evidence` | no | Map of adoption-evidence paths relative to the repository root, for example `profile`, `waiver_log`, and `review_dispositions` |
 
 A not-applicable entry without a `reason` is invalid. Omitting a governing standard is not a substitute for a not-applicable entry.

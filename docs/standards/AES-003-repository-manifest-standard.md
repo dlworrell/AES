@@ -2,7 +2,7 @@
 
 Status: Adopted
 Owner: AES
-Version: 0.3.0
+Version: 0.4.0
 
 ## Purpose
 
@@ -48,9 +48,11 @@ A human or tool that creates or updates the repository manifest.
 
 ## Manifest Structure
 
-A repository manifest should be stored at the repository root unless another location is explicitly documented.
+A governed repository has one manifest, `aes-manifest.yaml`, at the repository root.
 
-The standard manifest filename is `aes-manifest.yaml`.
+`.aems/` holds settings for AEMS tools. It is not a second manifest. A reader may accept `.aems/manifest.yaml`, `.aems/manifest.yml` or `.aems/manifest.json` when there is no root manifest.
+
+The [manifest field reference](AES-003-manifest-fields.md) gives the key of every required and optional field.
 
 The manifest should be YAML-first for human maintenance and compatible with schema-based validation.
 
@@ -69,6 +71,17 @@ The manifest is organized into sections for:
 - and, optionally, licensing decisions.
 
 AEMS should treat the manifest as the primary machine-readable entry point for repository inspection.
+
+## Manifest Versioning
+
+`manifest_version` is a semantic version of the manifest format, not of the repository.
+
+- A patch change corrects wording. A minor change adds optional fields. A major change removes a field, changes its meaning or makes a new field required.
+- A reader shall accept any minor or patch version of a major version it supports. It shall report fields it does not know, and shall not fail because of them.
+- A reader shall refuse a major version it does not support.
+- A new major version needs migration guidance before any repository is asked to move.
+
+The present format is `1.0.0`. Older manifests that give only `schema_version: 1` use the same format.
 
 ## Standard Applicability
 
@@ -114,9 +127,13 @@ When `licensing` is declared:
 
 Per ADR-0007 §2.5, this declaration is proposed for report-only use in pilot scopes. Its normative form is to be confirmed from pilot evidence before AES adopts it.
 
-## Planned Fields
+## Governance Back-Pointer
 
-A Catylist governance back-pointer from the manifest to the Catylist inventory is planned under dlworrell/Catylist#18. This version does not define it, and producers should not introduce ad hoc fields for it.
+A manifest may name its governing repository, its Catylist class and the inventory revision it was checked against. The [field reference](AES-003-manifest-fields.md#governance-back-pointer) defines the keys. They become required only when Catylist completes dlworrell/Catylist#18 and the owner approves it.
+
+## Examples
+
+[One valid manifest and three invalid ones](examples/AES-003/README.md) show the expected result of each.
 
 ## Related Documents
 
@@ -129,6 +146,7 @@ A Catylist governance back-pointer from the manifest to the Catylist inventory i
 
 ## Revision History
 
+- 0.4.0: 2026-12-26. Gives the key of each required and optional field, the versioning rules, the governance back-pointer and examples ([ADR-0006](../../adr/ADR-0006-project-zero-states-and-manifest-fields.md)). The fields AES-003 already named become required; older keys stay valid.
 - 0.3.0: Adds the optional `licensing` declaration for repository default and path-override licensing decisions (Catylist ADR-0007 §2.4). Backward compatible: manifests without `licensing` are unchanged. The document is adopted (Catylist ADR-0018); the `licensing` declaration itself stays proposed and report-only, as its section states.
 - 0.2.0: Added the optional `scopes` declaration and the explicit not-applicable form for governing standards (Catylist ADR-0004). Backward compatible: manifests without `scopes` are unchanged.
 - 0.1.0: Initial draft.

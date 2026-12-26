@@ -2,7 +2,7 @@
 
 Status: Adopted
 Owner: AES
-Version: 0.1.1
+Version: 0.2.0
 
 ## Purpose
 
@@ -109,6 +109,47 @@ Project Zero follows this workflow:
 
 The workflow shall preserve evidence sufficient to explain the repository state and any accepted deferrals.
 
+## Project Zero States
+
+A repository in Project Zero is in exactly one of these states. States are passed
+in order. A repository enters a state when it has left the one before it, and
+enters `UNINITIALIZED` when it exists and has an owner.
+
+| State | Input | Output and required evidence | Exit criteria |
+|---|---|---|---|
+| `UNINITIALIZED` | An existing repository | A repository manifest | The manifest exists and can be parsed |
+| `INVENTORY` | Version-controlled content | Repository inventory and documentation inventory, tied to a revision | Every tracked file is counted |
+| `METADATA` | Manifest | The required AES-003 fields | No required field is missing |
+| `CLASSIFICATION` | Inventory and manifest | Ownership class and documentation authority | Both are declared |
+| `VALIDATION` | Everything above | Validation results for the manifest and its references | No unresolved validation finding |
+| `AUTOMATION` | Capabilities the manifest enables | Evidence that each enabled capability is available | No enabled capability is unavailable |
+| `CERTIFICATION` | Evidence from every earlier state | A version-controlled certification record and any accepted deferrals | The owner, or a designated engineering authority, has approved the record |
+| `ENGINEERING_READY` | An approved certification | A manifest that declares `ENGINEERING_READY` | None. Project Zero is complete |
+
+- A declared state shall not be later than the state the evidence supports.
+- When evidence for an earlier state is lost or found wrong, the repository
+  returns to that state.
+- A requirement covered by an accepted deferral does not block its state.
+
+### Certification
+
+Certification is a decision, not a test result. The record shall name the
+repository revision, the evidence reviewed, each accepted deferral, the person
+who approved it and the date. An assessment tool shall not approve it.
+
+### Relationship to the manifest and to issues
+
+The manifest declares the state in `project_zero.state` and the certification
+record in `project_zero.certification` (AES-003). Unfinished requirements should
+be tracked as issues in the repository that owns the work. An open issue is not
+an accepted deferral, and closing an issue is not evidence by itself.
+
+### What AES requires and what AEMS does
+
+This standard defines the states, evidence and exit criteria. AEMS inspects
+repositories against them, and its commands, output formats and finding names are
+its own. A repository may meet this standard without AEMS.
+
 ## Evidence Requirements
 
 Project Zero completion shall be supported by objective engineering evidence.
@@ -190,6 +231,7 @@ AEMS should automate assessment where practical. Engineering judgment remains wi
 | 0.1.0 | Draft Complete | Initial Project Zero standard. |
 | 0.1.0 | Adopted | 2026-12-03: status changed from Draft Complete by Catylist ADR-0018, decision 2. No requirement changed. |
 | 0.1.1 | Adopted | 2026-12-23: informative references give editions (ADR-0004). No requirement changed. |
+| 0.2.0 | Adopted | 2026-12-26: adds the Project Zero states, their evidence and exit criteria, and the certification record (ADR-0006). |
 
 ## Document Status
 
